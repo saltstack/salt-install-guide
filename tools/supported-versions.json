@@ -1,11 +1,11 @@
 {
     "versions": {
-        "3006.30": {
+        "3006.31": {
             "default": false,
             "type": "LTS",
             "relenv_python": "3.10"
         },
-        "3008.5": {
+        "3008.6": {
             "default": true,
             "type": "LTS",
             "relenv_python": "3.14"
