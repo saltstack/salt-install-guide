@@ -29,6 +29,7 @@ for the latest announcements.
 Release announcements
 =====================
 
+* **Dec 21, 2026:** `3008.7 <https://docs.saltproject.io/en/3008/topics/releases/3008.7.html>`_ is now available.
 * **Oct 26, 2026:** `3008.6 <https://docs.saltproject.io/en/3008/topics/releases/3008.6.html>`_ is now available.
 * **Oct 26, 2026:** `3007.18 <https://docs.saltproject.io/en/3007/topics/releases/3007.18.html>`_ is now available.
 * **Oct 26, 2026:** `3006.31 <https://docs.saltproject.io/en/3006/topics/releases/3006.31.html>`_ is now available.
